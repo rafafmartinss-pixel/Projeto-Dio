@@ -21,3 +21,6 @@ Indicador percentual que mostra o desempenho mensal da carteira em relação ao 
 
 
 O principal objetivo da planilha é fornecer uma visão clara da evolução dos investimentos em diferentes prazos.
+
+
+https://unisateste-my.sharepoint.com/:x:/g/personal/czoarafael_estudante_unisa_br/IQBT-0ElqHMoQJpxpnA_aDDdAQK91nWlEY5rL4Bku0L18Rw?e=lSMmnu
